@@ -16,6 +16,8 @@
                 <artist>@TCR:ABCD:A.........................................................................................</artist>
                 <year>2026</year>
                 <length>0:30</length>
+                <force>80</force> <!-- km/h for fadein/out effect -->
+			    <volume>-4</volume>
             </song>
         </songs>
     </radio>
