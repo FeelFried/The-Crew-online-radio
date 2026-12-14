@@ -41,7 +41,9 @@ memory; the plugin finds them and writes the stream's current song there wheneve
 ### Their streams (TheCrewOnlineRadio.ini)
 
 Next to the plugin; made on the first start. One line per station, as many as you like:
+
 Example:
+
     abcd=https://ice2.somafm.com/groovesalad-128-mp3
     efgh=https://tavr.tvstitch.com/KissFM
 
@@ -83,3 +85,7 @@ The plugin is `build\Release\TheCrewOnlineRadio.asi`.
 
 MinHook (third_party/minhook): BSD 2-clause, by Tsuda Kageyu. dr_mp3 / dr_flac / dr_wav, stb_vorbis:
 public domain / MIT-0. The radio engine comes from GTA6 Custom Radio.
+
+#PS
+
+100% Made by our god and saviour Claude AI 
