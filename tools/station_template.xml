@@ -4,7 +4,7 @@
         <!-- The station's id: 4 letters or digits. Its stream goes on the line "abcd=..." in TheCrewOnlineRadio.ini. -->
         <id>ABCD</id>
         <name>My Online Radio</name>
-        <logo>%drive%:\path\to\logo.dds</logo>
+        <logo>%drive%:\path\to\logo.dds</logo> <!-- 1:1 square DXT5 DDS image (64x64, 128x128, 512x512 etc.) -->
         <songs>
             <song>
                 <!-- tools\online_station_track.wav from this project -->
