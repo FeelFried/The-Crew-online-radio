@@ -1,0 +1,22 @@
+<project>
+    <fmod>C:\Program Files (x86)\FMOD SoundSystem\FMOD Designer\fmod_designercl.exe</fmod>
+    <radio>
+        <!-- The station's id: 4 letters or digits. Its stream goes on the line "abcd=..." in TheCrewOnlineRadio.ini. -->
+        <id>ABCD</id>
+        <name>My Online Radio</name>
+        <logo>%drive%:\path\to\logo.dds</logo>
+        <songs>
+            <song>
+                <!-- tools\online_station_track.wav from this project -->
+                <file>%drive%:\path\to\empty.wav</file> <!-- use file from tools folder -->
+                <!-- The marks the plugin writes the song playing on the stream over: "@TCR:<id>:T" (title)
+                     and "@TCR:<id>:A" (artist), filled up with dots. Their length is the room for the
+                     text (16..400 characters; these are 100). -->
+                <name>@TCR:ABCD:T.........................................................................................</name>
+                <artist>@TCR:ABCD:A.........................................................................................</artist>
+                <year>2026</year>
+                <length>0:30</length>
+            </song>
+        </songs>
+    </radio>
+</project>
